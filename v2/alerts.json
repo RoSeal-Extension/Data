@@ -1,3 +1,9 @@
 {
-  "agreementsUpdated": 0
+  "agreementsUpdated": 0,
+  "alerts": [{
+    "id": 404,
+    "content": "RoSeal has been discontinued. Click here for more information.",
+    "contentLink": "https://www.roseal.live/discontinuation-notice",
+    "dismissable": true
+  }]
 }
