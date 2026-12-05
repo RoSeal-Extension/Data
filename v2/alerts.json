@@ -3,7 +3,7 @@
   "alerts": [{
     "id": 404,
     "content": "RoSeal has been discontinued. Click here for more information.",
-    "contentLink": "https://www.roseal.live/discontinuation-notice",
+    "contentLink": "www.roseal.live/discontinuation-notice",
     "dismissable": true
   }]
 }
